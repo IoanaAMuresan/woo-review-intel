@@ -1,0 +1,5 @@
+echo "data/
+reports/
+node_modules/
+.env
+" > .gitignore

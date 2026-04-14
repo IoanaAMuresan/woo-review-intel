@@ -1,0 +1,80 @@
+{
+  "source": "g2",
+  "fetched_at": "2026-04-14T12:59:37.547Z",
+  "total_reviews": 1248,
+  "overall_rating": 4.4,
+  "complaint_themes": [
+    {
+      "theme": "Slow Performance",
+      "mentions": 20,
+      "detail": "Performance and site speed issues, especially on larger stores with multiple plugins installed"
+    },
+    {
+      "theme": "Expensive/Paid Extensions",
+      "mentions": 20,
+      "detail": "Many advanced features require paid extensions, increasing costs over time"
+    },
+    {
+      "theme": "Limited Features (Core)",
+      "mentions": 11,
+      "detail": "Basic functionality requires additional plugins to activate fundamental features"
+    },
+    {
+      "theme": "Integration Issues",
+      "mentions": 11,
+      "detail": "Plugin conflicts and compatibility issues, especially after WordPress/theme updates"
+    },
+    {
+      "theme": "Update Issues",
+      "mentions": 9,
+      "detail": "Updates to WordPress, themes, or plugins occasionally cause compatibility problems requiring maintenance"
+    },
+    {
+      "theme": "Learning Curve/Complexity",
+      "mentions": 15,
+      "detail": "Can feel complex for beginners and non-technical users; requires technical knowledge for advanced setup"
+    },
+    {
+      "theme": "Outdated Interface",
+      "mentions": 8,
+      "detail": "Interface feels clunky and outdated, especially subscriptions and reporting features"
+    }
+  ],
+  "praise_themes": [
+    {
+      "theme": "Ease of Use",
+      "mentions": 45,
+      "detail": "Easy to set up products and manage online store operations"
+    },
+    {
+      "theme": "Easy Integration",
+      "mentions": 38,
+      "detail": "Seamless WordPress integration, works beautifully with existing WordPress sites"
+    },
+    {
+      "theme": "Plugin Flexibility",
+      "mentions": 30,
+      "detail": "Thousands of commercial and free extensions available for customization"
+    },
+    {
+      "theme": "E-commerce Services",
+      "mentions": 27,
+      "detail": "Comprehensive e-commerce functionality including payment gateways, shipping, inventory management"
+    },
+    {
+      "theme": "Customizability",
+      "mentions": 23,
+      "detail": "Ability to fully design and tailor stores to specific business needs without complex coding"
+    },
+    {
+      "theme": "Free Core Product",
+      "mentions": 15,
+      "detail": "Core plugin is free and open-source, making it accessible for small businesses"
+    },
+    {
+      "theme": "Scalability",
+      "mentions": 12,
+      "detail": "Can start simple and expand as business needs grow"
+    }
+  ]
+}
